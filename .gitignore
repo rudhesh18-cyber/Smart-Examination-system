@@ -1,0 +1,47 @@
+# Smart Examination System - Git Ignore
+
+# Uploaded files
+uploads/images/*
+!uploads/images/.htaccess
+!uploads/images/index.php
+
+# Configuration files with sensitive data
+config/local.php
+
+# Logs
+*.log
+logs/
+
+# IDE files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Cache
+cache/
+*.cache
+
+# Environment files
+.env
+.env.local
+
+# Backup files
+*.bak
+*.backup
+*.sql.backup
+
+
+
